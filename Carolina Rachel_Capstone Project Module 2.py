@@ -90,8 +90,10 @@ def update_menu():
 def delete_menu():
     while True:
         read_menu()
+        emp_id = int(input("Membuat ID Karyawan yang ingin dihapus: "))
+        
         deletequestion = input ("Are you sure to delete the data?")
-        if read_menu in employees:
+        if emp_id in employees:
             deletequestion == "Yes"
             print ("Data successfully deleted")
         else:
@@ -113,4 +115,5 @@ def mainmenu():
             delete_menu()
         elif inputmenu == "5":
             print ("Keluar dari program")
+
         break
